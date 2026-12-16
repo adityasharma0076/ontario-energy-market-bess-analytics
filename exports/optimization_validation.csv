@@ -1,0 +1,11 @@
+Validation Check,Status
+720 dispatch observations,PASS
+Storage capacity respected,PASS
+Nonnegative SOC,PASS
+Charging power respected,PASS
+Discharging power respected,PASS
+No simultaneous charging and discharging,PASS
+Daily charging budget respected,PASS
+Daily terminal SOC equals zero,PASS
+Hourly energy balance reconciled,PASS
+Optimized margin exceeds or matches baseline,PASS

@@ -1,0 +1,8 @@
+Validation Check,Result
+Expected 720 observations,PASS
+No failed reports,PASS
+No duplicate timestamps,PASS
+No missing prices,PASS
+No missing hours,PASS
+All prices finite,PASS
+24 observations per day,PASS

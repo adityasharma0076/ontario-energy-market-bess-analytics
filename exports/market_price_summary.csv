@@ -1,0 +1,10 @@
+Metric,Value
+Total observations,720.0
+Average price ($/MWh),54.844069444444436
+Median price ($/MWh),49.605000000000004
+Minimum price ($/MWh),15.2
+Maximum price ($/MWh),148.5
+Price volatility ($/MWh),21.301969310143658
+Negative price hours,0.0
+Negative price hours (%),0.0
+95th percentile price ($/MWh),93.57549999999999
